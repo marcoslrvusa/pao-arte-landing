@@ -171,12 +171,14 @@ footer .h{font-size:clamp(30px,3.4vw,48px);max-width:18ch}
 .vazio{padding:40px 0;opacity:.7}
 form.dados{padding:18px 26px 26px;border-top:2px solid var(--tinta);display:grid;gap:12px;background:#fff8ec}
 form.dados .total{display:flex;justify-content:space-between;font-weight:700}
-form.dados .total b{font:800 24px Besley,serif}
+form.dados .total b{font:800 20px Besley,serif;text-align:right}
 form.dados label{display:grid;gap:4px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 form.dados input,form.dados select,form.dados textarea{border:1.5px solid rgba(23,17,12,.35);background:var(--farinha);padding:11px 12px;font-size:16px;font-weight:500;letter-spacing:0;text-transform:none}
 form.dados .par{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 form.dados .aviso{font-size:13px;opacity:.75}
 form.dados .btn{justify-content:center;background:var(--cereja)}
+.porque{margin-top:24px;padding:18px 22px;border-left:4px solid var(--laranja);background:rgba(246,240,228,.1);max-width:720px}
+.porque.claro{background:#fff8ec;margin-top:40px}.porque b{display:block;font-weight:700;margin-bottom:6px}.porque p{font-size:15px;line-height:1.55;opacity:.9}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--tinta);color:var(--farinha);padding:14px 20px;z-index:90;transition:transform .35s var(--ease);font-weight:600}
 .toast.on{transform:translate(-50%,0)}
 
@@ -242,7 +244,7 @@ form.dados .btn{justify-content:center;background:var(--cereja)}
       <div>
         <div class="abas" role="tablist" id="abasNatal"></div>
         <ul class="menu" id="menuNatal"></ul>
-        <p style="margin-top:18px;font-size:14px;opacity:.75">Valores e disponibilidade confirmados pela equipe no WhatsApp, com calma, antes de fechar o pedido.</p>
+        <div class="porque"><b>Por que o valor não aparece aqui?</b><p>Ceia e assados são vendidos por peso, em balança aferida pelo Inmetro, que fiscaliza com rigor. Por isso o valor final só fecha na pesagem do seu pedido: você paga exatamente o que leva. Bolos e sobremesas variam com tamanho e acabamento. Monte sua lista e a equipe confirma o valor exato pelo WhatsApp antes de você fechar. Pedir orçamento não obriga a comprar.</p></div>
       </div>
       <div class="foto-n rv"><img src="fotos/natal-loja.webp" alt="Loja da Doces & Sabores decorada para o Natal" loading="lazy">
         <div class="fita"><div class="trilho" data-fita="Feliz Natal|Doces &amp; Sabores"></div></div></div>
@@ -254,10 +256,11 @@ form.dados .btn{justify-content:center;background:var(--cereja)}
   <div class="wrap">
     <div class="topo">
       <h2 class="h rv">Monte sua <em>encomenda.</em></h2>
-      <p>Escolha os itens, diga a data e o horário. Sua mensagem chega pronta no nosso WhatsApp. Itens sem valor no site são orçados na conversa.</p>
+      <p>Escolha os itens, diga a data e o horário. Sua mensagem chega pronta no nosso WhatsApp e a equipe responde com o valor exato.</p>
     </div>
     <div class="cats" role="tablist" id="cats"></div>
     <div class="produtos" id="produtos"></div>
+    <div class="porque claro"><b>Por que o valor não aparece aqui?</b><p>Ceia e assados são vendidos por peso, em balança aferida pelo Inmetro, que fiscaliza com rigor. Por isso o valor final só fecha na pesagem do seu pedido: você paga exatamente o que leva. Bolos e sobremesas variam com tamanho e acabamento. Monte sua lista e a equipe confirma o valor exato pelo WhatsApp antes de você fechar. Pedir orçamento não obriga a comprar.</p></div>
   </div>
 </section>
 
@@ -320,7 +323,7 @@ form.dados .btn{justify-content:center;background:var(--cereja)}
     <header><h2 class="h" id="tituloSacola">Sua <em>encomenda</em></h2><button class="fechar" type="button" aria-label="Fechar" data-fechar>×</button></header>
     <div class="itens" id="itens"></div>
     <form class="dados" id="form">
-      <div class="total"><span>Total estimado</span><b id="total">—</b></div>
+      <div class="total"><span>Valor</span><b id="total">—</b></div>
       <label>Seu nome<input name="nome" required autocomplete="name"></label>
       <div class="par">
         <label>Receber<select name="modo"><option>Retirar na loja</option><option>Entrega em Alta Floresta</option><option>Entrega em Carlinda</option><option>Entrega em Paranaíta</option></select></label>
@@ -331,7 +334,7 @@ form.dados .btn{justify-content:center;background:var(--cereja)}
         <label>Telefone<input name="tel" inputmode="tel" autocomplete="tel"></label>
       </div>
       <label>Observações<textarea name="obs" rows="2" placeholder="Mensagem no bolo, alergias, endereço…"></textarea></label>
-      <p class="aviso" id="aviso">A equipe confirma disponibilidade, valores e entrega pelo WhatsApp.</p>
+      <p class="aviso" id="aviso">O valor exato vem pelo WhatsApp antes de você fechar: itens por peso fecham na pesagem, em balança aferida pelo Inmetro: você paga exatamente o que leva. Enviar não obriga a comprar.</p>
       <button class="btn" type="submit">Enviar pelo WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3.5 12h15.5M13.5 5.5 20 12l-6.5 6.5"/></svg></button>
     </form>
   </aside>
@@ -434,7 +437,7 @@ function render(){
       <small>${i.preco==null?'valor a combinar':brl(i.preco*i.q)+(i.un?' (por kg, estimado)':'')}</small></div>`).join('')
     :'<p class="vazio">Sua encomenda está vazia. Escolha itens no cardápio de Natal ou nas categorias.</p>';
   const tot=[...sacola.values()].reduce((s,i)=>s+(i.preco||0)*i.q,0);
-  $('#total').textContent=tot?brl(tot):'a combinar';
+  $('#total').textContent=tot?brl(tot):'confirmado no WhatsApp';
 }
 const abrir=()=>{$('#gaveta').classList.add('aberta');document.body.style.overflow='hidden'};
 const fechar=()=>{$('#gaveta').classList.remove('aberta');document.body.style.overflow=''};
