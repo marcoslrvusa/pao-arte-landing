@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Réveillon 2027 · Calendário de postagens · Doces & Sabores</title>
+<meta name="claude:search" content="Calendário de postagens de Ano Novo da Doces & Sabores, de 28/12 a 01/01, com três opções de layout para escolher. Cada publicação numerada mostra a arte de feed e de story, a legenda para copiar e a imagem para baixar, além da prévia do perfil no Instagram.">
+<style>
+@font-face{font-family:Besley;src:url("fonts/besley-normal-400_900.woff2");font-weight:400 900}
+@font-face{font-family:Besley;font-style:italic;src:url("fonts/besley-italic-400_900.woff2");font-weight:400 900}
+@font-face{font-family:Figtree;src:url("fonts/figtree-normal-400_800.woff2");font-weight:400 800}
+:root{--cafe:#17110C;--farinha:#F6F0E4;--ouro:#FFA216;--ouro-esc:#A85800;--linha:#E9DCC6;--laranja:#FFA216}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--cafe);background:var(--farinha);line-height:1.5}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+.capa{text-align:center;padding:44px 20px 36px;background:var(--laranja)}
+.capa small{display:block;font-weight:700;letter-spacing:.3em;text-transform:uppercase;font-size:11px}
+h1{font-family:Besley,serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(30px,6vw,52px);line-height:1.1;margin:10px 0 12px}
+h1 em{font-weight:600}
+.capa p{max-width:620px;margin:0 auto;font-size:16px}
+.capa .aviso{margin-top:12px;font-size:14px}
+main{max-width:1120px;margin:0 auto;padding:0 20px 60px}
+.dia{padding-top:36px}
+.dia header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:2px solid var(--ouro);padding-bottom:8px;margin-bottom:16px}
+h2{font-family:Besley,serif;font-weight:800;font-size:25px;line-height:1.2}
+h2 i{font-weight:600;color:var(--ouro-esc)}
+.dia header em{font-style:normal;font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro-esc);text-align:right}
+.cartoes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.cartao{display:flex;flex-direction:column;gap:8px;text-align:left;background:#fff;border:1px solid var(--linha);padding:12px;min-width:0}
+.cartao:hover{border-color:var(--ouro);box-shadow:0 10px 26px rgba(110,75,10,.14)}
+.topo{display:flex;align-items:center;gap:8px;font-size:12px}
+.n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--cafe);color:var(--farinha);font-size:12px}
+time{font-weight:800}
+.topo i{margin-left:auto;font-style:normal;color:#77633F}
+.cartao strong{font-family:Besley,serif;font-weight:700;font-size:17px;line-height:1.25;min-height:2.5em}
+.imgs{display:flex;gap:8px;align-items:flex-start;justify-content:center;margin-top:auto}
+figure{position:relative;min-width:0}
+figure img{display:block;width:100%;border:1px solid #F0E4C8}
+.q{flex:16}.v{flex:9}
+.imgs .v:only-child{flex:0 0 50%}
+.pilha{position:absolute;right:6px;top:6px;background:rgba(23,17,12,.82);color:#fff;font-size:10px;padding:2px 7px}
+.bloco{margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:28px;align-items:start}
+.bloco h3{font-family:Besley,serif;font-size:21px;margin-bottom:10px}
+.perfil{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--linha);border-bottom:0;padding:12px}
+.perfil .bola{width:46px;height:46px;border-radius:50%;border:2px solid var(--laranja);display:grid;place-items:center;font-family:Besley,serif;font-weight:700}
+.perfil b{display:block;font-size:14px}.perfil span{font-size:12px;color:#77633F}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#fff;border:1px solid var(--linha);padding:2px}
+.grade button{min-width:0}.grade img{display:block;width:100%}
+ul{padding-left:18px}li{margin-bottom:8px;font-size:14px}
+.cardapio{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--linha);padding:14px}
+.cardapio img{width:120px;border:1px solid var(--linha)}
+.bt{display:inline-block;background:var(--cafe);color:var(--farinha);font-weight:700;font-size:13px;padding:9px 16px;text-decoration:none;margin:8px 8px 0 0}
+.bt.claro{background:#fff;color:var(--cafe);border:1px solid var(--cafe)}
+.opcoes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;padding-top:32px}
+.opcao{background:#fff;border:2px solid var(--linha);padding:16px;text-align:left}
+.opcao[aria-pressed=true]{border-color:var(--cafe);box-shadow:inset 0 0 0 2px var(--cafe)}
+.opcao b{display:block;font-family:Besley,serif;font-size:22px;line-height:1.2;margin-bottom:4px}.opcao b i{font-weight:600;color:var(--ouro-esc)}
+.opcao p{font-size:14px;margin-bottom:12px}.opcao .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.opcao img{display:block;width:100%;border:1px solid var(--linha)}
+.barra{position:sticky;top:0;z-index:5;display:flex;gap:8px;align-items:center;justify-content:center;background:var(--farinha);padding:12px 0;margin-top:20px;border-bottom:1px solid var(--linha)}
+.barra span{font-size:13px}.troca{white-space:nowrap;padding:9px 16px;border:1px solid var(--cafe);font-weight:700;font-size:13px;background:#fff}.troca[aria-pressed=true]{background:var(--cafe);color:var(--farinha)}
+dialog{margin:auto;width:min(760px,94vw);max-height:92vh;border:1px solid var(--ouro);padding:0;background:var(--farinha);color:var(--cafe)}
+dialog::backdrop{background:rgba(23,17,12,.72)}
+.mod{padding:18px}
+.mod .cab{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:12px}
+.mod h3{font-family:Besley,serif;font-size:22px;line-height:1.2}
+.fecha{font-size:26px;line-height:1;padding:0 6px}
+.palco{display:grid;grid-template-columns:minmax(0,16fr) minmax(0,9fr);gap:12px;align-items:start}
+.palco.so{grid-template-columns:minmax(0,320px);justify-content:center}
+.trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;min-width:0}
+.trilho img{width:100%;flex:0 0 100%;scroll-snap-align:start}
+.palco>div{min-width:0}.palco img{display:block;width:100%}
+.dica{font-size:12px;color:#77633F;margin-top:6px}
+.legenda{white-space:pre-wrap;background:#fff;border:1px solid var(--linha);padding:14px;font-size:14px;margin-top:14px;user-select:text}
+@media(max-width:560px){.palco{grid-template-columns:1fr}.palco .st{width:70%;margin:0 auto}}
+</style>
+</head>
+<body>
+<header class="capa">
+  <small>Doces &amp; Sabores · Alta Floresta/MT</small>
+  <h1>Réveillon 2027: <em>três opções para escolher</em></h1>
+  <p>De segunda, 28/12, a sexta, 01/01: 10 publicações no feed e 15 stories, completas nas três opções. Escolha a opção e toque em qualquer peça para ver grande, copiar a legenda e baixar.</p>
+  <p class="aviso">Horários sugeridos, de Alta Floresta. Encomendas até 30/12, às 12h.</p>
+</header>
+<main>
+<div class="opcoes">
+  <button class="opcao" data-op="opcao-a"><b>Opção A: <i>Fita solta</i></b><p>Mesa branca e aberta, o prato da casa em destaque e a Fita laranja, a mesma das embalagens, solta como serpentina.</p><span class="tri"><img src="thumbs/opcao-a/feed/cardapio-1-capa.jpg" alt=""><img src="thumbs/opcao-a/feed/porco.jpg" alt=""><img src="thumbs/opcao-a/feed/feliz.jpg" alt=""></span></button>
+  <button class="opcao" data-op="opcao-b"><b>Opção B: <i>A virada</i></b><p>O contador gira de 2026 para 2027 um pouco mais a cada post e completa a volta no dia 01/01. Laranja, foto grande e a Fita na emenda.</p><span class="tri"><img src="thumbs/opcao-b/feed/cardapio-1-capa.jpg" alt=""><img src="thumbs/opcao-b/feed/porco.jpg" alt=""><img src="thumbs/opcao-b/feed/feliz.jpg" alt=""></span></button>
+  <button class="opcao" data-op="opcao-c"><b>Opção C: <i>Chuva de brilho</i></b><p>Balões metalizados na letra da casa, confete e serpentina em laranja e champanhe. A mais festiva: 2027 flutua em volta do prato.</p><span class="tri"><img src="thumbs/opcao-c/feed/cardapio-1-capa.jpg" alt=""><img src="thumbs/opcao-c/feed/terrine.jpg" alt=""><img src="thumbs/opcao-c/feed/feliz.jpg" alt=""></span></button>
+</div>
+<div class="barra"><span>Você está vendo:</span><button class="troca" data-op="opcao-a">Opção A</button><button class="troca" data-op="opcao-b">Opção B</button><button class="troca" data-op="opcao-c">Opção C</button></div>
+<section class="dia"><header><h2>28/12 <i>Segunda</i></h2><em>Cardápio no ar</em></header><div class="cartoes"><button class="cartao" data-n="1"><span class="topo"><b class="n">1</b><time>07:30</time><i>Carrossel + Story</i></span><strong>Cardápio de Ano Novo</strong><span class="imgs"><figure class="q"><img loading="lazy" data-rel="feed/cardapio-1-capa" src="thumbs/opcao-a/feed/cardapio-1-capa.jpg" alt=""><span class="pilha">1 de 4</span></figure><figure class="v"><img loading="lazy" data-rel="stories/cardapio" src="thumbs/opcao-a/stories/cardapio.jpg" alt=""></figure></span></button><button class="cartao" data-n="2"><span class="topo"><b class="n">2</b><time>10:00</time><i>Story</i></span><strong>Anote o prazo: 30/12</strong><span class="imgs"><figure class="v"><img loading="lazy" data-rel="stories/agenda" src="thumbs/opcao-a/stories/agenda.jpg" alt=""></figure></span></button><button class="cartao" data-n="3"><span class="topo"><b class="n">3</b><time>12:00</time><i>Feed + Story</i></span><strong>A virada começa pela tábua</strong><span class="imgs"><figure class="q"><img loading="lazy" data-rel="feed/tabua" src="thumbs/opcao-a/feed/tabua.jpg" alt=""></figure><figure class="v"><img loading="lazy" data-rel="stories/tabua" src="thumbs/opcao-a/stories/tabua.jpg" alt=""></figure></span></button><button class="cartao" data-n="4"><span class="topo"><b class="n">4</b><time>18:30</time><i>Feed + Story</i></span><strong>Você brinda. O forno é nosso</strong><span class="imgs"><figure class="q"><img loading="lazy" data-rel="feed/porco" src="thumbs/opcao-a/feed/porco.jpg" alt=""></figure><figure class="v"><img loading="lazy" data-rel="stories/porco" src="thumbs/opcao-a/stories/porco.jpg" alt=""></figure></span></button></div></section><section class="dia"><header><h2>29/12 <i>Terça</i></h2><em>Penúltimo dia</em></header><div class="cartoes"><button class="cartao" data-n="5"><span class="topo"><b class="n">5</b><time>07:30</time><i>Story</i></span><strong>Lentilha dá sorte</strong><span class="imgs"><figure class="v"><img loading="lazy" data-rel="stories/lentilha" src="thumbs/opcao-a/stories/lentilha.jpg" alt=""></figure></span></button><button class="cartao" data-n="6"><span class="topo"><b class="n">6</b><time>09:30</time><i>Feed + Story</i></span><strong>A terrine rende o primeiro elogio</strong><span class="imgs"><figure class="q"><img loading="lazy" data-rel="feed/terrine" src="thumbs/opcao-a/feed/terrine.jpg" alt=""></figure><figure class="v"><img loading="lazy" data-rel="stories/terrine" src="thumbs/opcao-a/stories/terrine.jpg" alt=""></figure></span></button><button class="cartao" data-n="7"><span class="topo"><b class="n">7</b><time>12:30</time><i>Feed + Story</i></span><strong>A mesa não esvazia</strong><span class="imgs"><figure class="q"><img loading="lazy" data-rel="feed/beliscar" src="thumbs/opcao-a/feed/beliscar.jpg" alt=""></figure><figure class="v"><img loading="lazy" data-rel="stories/beliscar" src="thumbs/opcao-a/stories/beliscar.jpg" alt=""></figure></span></button><button class="cartao" data-n="8"><span class="topo"><b class="n">8</b><time>17:00</time><i>Feed + Story</i></span><strong>O primeiro doce de 2027</strong><span class="imgs"><figure class="q"><img loading="lazy" data-rel="feed/sobremesa" src="thumbs/opcao-a/feed/sobremesa.jpg" alt=""></figure><figure class="v"><img loading="lazy" data-rel="stories/sobremesa" src="thumbs/opcao-a/stories/sobremesa.jpg" alt=""></figure></span></button><button class="cartao" data-n="9"><span class="topo"><b class="n">9</b><time>20:00</time><i>Story</i></span><strong>Amanhã é o último dia</strong><span class="imgs"><figure class="v"><img loading="lazy" data-rel="stories/amanha" src="thumbs/opcao-a/stories/amanha.jpg" alt=""></figure></span></button></div></section><section class="dia"><header><h2>30/12 <i>Quarta</i></h2><em>Último dia, até 12h</em></header><div class="cartoes"><button class="cartao" data-n="10"><span class="topo"><b class="n">10</b><time>07:00</time><i>Feed + Story</i></span><strong>Último dia, só até as 12h</strong><span class="imgs"><figure class="q"><img loading="lazy" data-rel="feed/hoje" src="thumbs/opcao-a/feed/hoje.jpg" alt=""></figure><figure class="v"><img loading="lazy" data-rel="stories/hoje" src="thumbs/opcao-a/stories/hoje.jpg" alt=""></figure></span></button><button class="cartao" data-n="11"><span class="topo"><b class="n">11</b><time>10:00</time><i>Story</i></span><strong>Faltam duas horas</strong><span class="imgs"><figure class="v"><img loading="lazy" data-rel="stories/duas-horas" src="thumbs/opcao-a/stories/duas-horas.jpg" alt=""></figure></span></button><button class="cartao" data-n="12"><span class="topo"><b class="n">12</b><time>13:00</time><i>Story</i></span><strong>Lista fechada, forno ligado</strong><span class="imgs"><figure class="v"><img loading="lazy" data-rel="stories/fechada" src="thumbs/opcao-a/stories/fechada.jpg" alt=""></figure></span></button></div></section><section class="dia"><header><h2>31/12 <i>Quinta</i></h2><em>Retirada e virada</em></header><div class="cartoes"><button class="cartao" data-n="13"><span class="topo"><b class="n">13</b><time>08:00</time><i>Feed + Story</i></span><strong>Sua ceia está pronta</strong><span class="imgs"><figure class="q"><img loading="lazy" data-rel="feed/retirada" src="thumbs/opcao-a/feed/retirada.jpg" alt=""></figure><figure class="v"><img loading="lazy" data-rel="stories/retirada" src="thumbs/opcao-a/stories/retirada.jpg" alt=""></figure></span></button><button class="cartao" data-n="14"><span class="topo"><b class="n">14</b><time>19:00</time><i>Feed + Story</i></span><strong>Boa virada, Alta Floresta</strong><span class="imgs"><figure class="q"><img loading="lazy" data-rel="feed/brinde" src="thumbs/opcao-a/feed/brinde.jpg" alt=""></figure><figure class="v"><img loading="lazy" data-rel="stories/brinde" src="thumbs/opcao-a/stories/brinde.jpg" alt=""></figure></span></button></div></section><section class="dia"><header><h2>01/01 <i>Sexta</i></h2><em>Feliz 2027</em></header><div class="cartoes"><button class="cartao" data-n="15"><span class="topo"><b class="n">15</b><time>09:00</time><i>Feed + Story</i></span><strong>Feliz 2027, Alta Floresta</strong><span class="imgs"><figure class="q"><img loading="lazy" data-rel="feed/feliz" src="thumbs/opcao-a/feed/feliz.jpg" alt=""></figure><figure class="v"><img loading="lazy" data-rel="stories/feliz" src="thumbs/opcao-a/stories/feliz.jpg" alt=""></figure></span></button></div></section>
+<div class="bloco">
+  <div>
+    <h3>Cardápio para o WhatsApp</h3>
+    <div class="cardapio">
+      <img loading="lazy" data-rel="stories/cardapio" src="thumbs/opcao-a/stories/cardapio.jpg" alt="Cardápio de Ano Novo">
+      <div><p>O cardápio completo em uma imagem só, para responder quem chamar.</p>
+        <button class="bt" data-baixar="stories/cardapio.jpg">Baixar</button><button class="bt claro" data-n="1">Ver grande</button></div>
+    </div>
+    <h3 style="margin-top:28px">Antes de aprovar, confira</h3>
+    <ul>
+      <li>A foto da <b>terrine</b> (peça 6) é a de gorgonzola com frutas vermelhas?</li>
+      <li>A foto do <b>porco</b> (peça 4 e cardápio) representa o porco à paraguaia deste ano?</li>
+      <li>Ajustamos a escrita do cardápio: "Tábua de frios", "Porco à paraguaia" e "até 30/12, às 12h".</li>
+      <li>As peças 5 a 9 dizem "amanhã": só podem sair no dia 29/12.</li>
+    </ul>
+    <h3 style="margin-top:28px">Como publicar</h3>
+    <ul>
+      <li>Feed em 1:1. No cardápio, suba as 4 imagens na ordem.</li>
+      <li>No story, coloque o adesivo de link <b>wa.me/5566992152521</b> em cima do botão: o botão da arte não é clicável.</li>
+      <li>Se as encomendas lotarem antes do prazo, pule as peças que ainda chamam para encomendar.</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Como o perfil fica</h3>
+    <div class="perfil"><div class="bola">D&amp;S</div><div><b>docesesaboresaf</b><span>Padaria · Confeitaria · Rotisseria · Alta Floresta/MT</span></div></div>
+    <div class="grade"><button data-n="15"><img loading="lazy" data-rel="feed/feliz" src="thumbs/opcao-a/feed/feliz.jpg" alt="Feliz 2027, Alta Floresta"></button><button data-n="14"><img loading="lazy" data-rel="feed/brinde" src="thumbs/opcao-a/feed/brinde.jpg" alt="Boa virada, Alta Floresta"></button><button data-n="13"><img loading="lazy" data-rel="feed/retirada" src="thumbs/opcao-a/feed/retirada.jpg" alt="Sua ceia está pronta"></button><button data-n="10"><img loading="lazy" data-rel="feed/hoje" src="thumbs/opcao-a/feed/hoje.jpg" alt="Último dia, só até as 12h"></button><button data-n="8"><img loading="lazy" data-rel="feed/sobremesa" src="thumbs/opcao-a/feed/sobremesa.jpg" alt="O primeiro doce de 2027"></button><button data-n="7"><img loading="lazy" data-rel="feed/beliscar" src="thumbs/opcao-a/feed/beliscar.jpg" alt="A mesa não esvazia"></button><button data-n="6"><img loading="lazy" data-rel="feed/terrine" src="thumbs/opcao-a/feed/terrine.jpg" alt="A terrine rende o primeiro elogio"></button><button data-n="4"><img loading="lazy" data-rel="feed/porco" src="thumbs/opcao-a/feed/porco.jpg" alt="Você brinda. O forno é nosso"></button><button data-n="3"><img loading="lazy" data-rel="feed/tabua" src="thumbs/opcao-a/feed/tabua.jpg" alt="A virada começa pela tábua"></button><button data-n="1"><img loading="lazy" data-rel="feed/cardapio-1-capa" src="thumbs/opcao-a/feed/cardapio-1-capa.jpg" alt="Cardápio de Ano Novo"></button></div>
+  </div>
+</div>
+</main>
+<dialog id="dlg"><div class="mod" id="mod"></div></dialog>
+<script type="application/json" id="dados">[{"n": 1, "data": "28/12", "semana": "Segunda", "peca": "cardapio", "hora": "07:30", "titulo": "Cardápio de Ano Novo", "legenda": "O cardápio de Ano Novo está no ar. Arraste para ver as entradas, os pratos principais e as sobremesas.\n\nAs encomendas vão até quarta, 30/12, às 12h. Retirada na quinta, 31/12, até as 16h.\n\nPeça pelo WhatsApp (66) 99215-2521\n\n#AltaFloresta #AltaFlorestaMT #Reveillon2027 #CeiaDeAnoNovo #DocesESabores", "feed": ["cardapio-1-capa", "cardapio-2-entradas", "cardapio-3-principais", "cardapio-4-sobremesas"], "story": "cardapio"}, {"n": 2, "data": "28/12", "semana": "Segunda", "peca": "agenda", "hora": "10:00", "titulo": "Anote o prazo: 30/12", "legenda": "", "feed": [], "story": "agenda"}, {"n": 3, "data": "28/12", "semana": "Segunda", "peca": "tabua", "hora": "12:00", "titulo": "A virada começa pela tábua", "legenda": "Antes da contagem regressiva vem a conversa em volta da mesa. A tábua de frios é montada à mão, para abrir a noite sem pressa.\n\nAs encomendas vão até quarta, 30/12, às 12h. Retirada na quinta, 31/12, até as 16h.\n\nPeça pelo WhatsApp (66) 99215-2521\n\n#AltaFloresta #AltaFlorestaMT #Reveillon2027 #CeiaDeAnoNovo #DocesESabores", "feed": ["tabua"], "story": "tabua"}, {"n": 4, "data": "28/12", "semana": "Segunda", "peca": "porco", "hora": "18:30", "titulo": "Você brinda. O forno é nosso", "legenda": "Na última noite do ano, o seu lugar é perto de quem você gosta. O porco à paraguaia, o filé mignon e a fraldinha confitada saem prontos daqui.\n\nAs encomendas vão até quarta, 30/12, às 12h. Retirada na quinta, 31/12, até as 16h.\n\nPeça pelo WhatsApp (66) 99215-2521\n\n#AltaFloresta #AltaFlorestaMT #Reveillon2027 #CeiaDeAnoNovo #DocesESabores", "feed": ["porco"], "story": "porco"}, {"n": 5, "data": "29/12", "semana": "Terça", "peca": "lentilha", "hora": "07:30", "titulo": "Lentilha dá sorte", "legenda": "", "feed": [], "story": "lentilha"}, {"n": 6, "data": "29/12", "semana": "Terça", "peca": "terrine", "hora": "09:30", "titulo": "A terrine rende o primeiro elogio", "legenda": "Terrine de gorgonzola com frutas vermelhas: cremosa, marcante e bonita de servir. A entrada que puxa o primeiro elogio da noite.\n\nAmanhã, quarta, é o último dia para encomendar, até as 12h.\n\nPeça pelo WhatsApp (66) 99215-2521\n\n#AltaFloresta #AltaFlorestaMT #Reveillon2027 #CeiaDeAnoNovo #DocesESabores", "feed": ["terrine"], "story": "terrine"}, {"n": 7, "data": "29/12", "semana": "Terça", "peca": "beliscar", "hora": "12:30", "titulo": "A mesa não esvazia", "legenda": "Coalhada seca e quibe cru para ir beliscando enquanto o relógio não vira.\n\nAmanhã, quarta, é o último dia para encomendar, até as 12h.\n\nPeça pelo WhatsApp (66) 99215-2521\n\n#AltaFloresta #AltaFlorestaMT #Reveillon2027 #CeiaDeAnoNovo #DocesESabores", "feed": ["beliscar"], "story": "beliscar"}, {"n": 8, "data": "29/12", "semana": "Terça", "peca": "sobremesa", "hora": "17:00", "titulo": "O primeiro doce de 2027", "legenda": "Banoffee, cheesecake de frutas vermelhas, torta alemã, bombom de uva e morangoffee. Qual vai abrir o seu ano?\n\nAmanhã, quarta, é o último dia para encomendar, até as 12h.\n\nPeça pelo WhatsApp (66) 99215-2521\n\n#AltaFloresta #AltaFlorestaMT #Reveillon2027 #CeiaDeAnoNovo #DocesESabores", "feed": ["sobremesa"], "story": "sobremesa"}, {"n": 9, "data": "29/12", "semana": "Terça", "peca": "amanha", "hora": "20:00", "titulo": "Amanhã é o último dia", "legenda": "", "feed": [], "story": "amanha"}, {"n": 10, "data": "30/12", "semana": "Quarta", "peca": "hoje", "hora": "07:00", "titulo": "Último dia, só até as 12h", "legenda": "Hoje a lista de encomendas de Ano Novo fecha, ao meio-dia. Se a sua ceia ainda não está resolvida, é agora.\n\nRetirada amanhã, 31/12, até as 16h.\n\nPeça pelo WhatsApp (66) 99215-2521\n\n#AltaFloresta #AltaFlorestaMT #Reveillon2027 #CeiaDeAnoNovo #DocesESabores", "feed": ["hoje"], "story": "hoje"}, {"n": 11, "data": "30/12", "semana": "Quarta", "peca": "duas-horas", "hora": "10:00", "titulo": "Faltam duas horas", "legenda": "", "feed": [], "story": "duas-horas"}, {"n": 12, "data": "30/12", "semana": "Quarta", "peca": "fechada", "hora": "13:00", "titulo": "Lista fechada, forno ligado", "legenda": "", "feed": [], "story": "fechada"}, {"n": 13, "data": "31/12", "semana": "Quinta", "peca": "retirada", "hora": "08:00", "titulo": "Sua ceia está pronta", "legenda": "Quem encomendou retira hoje, até as 16h, na padaria.\n\nAv. Ariosto da Riva, 2931, Alta Floresta/MT.\n\nCombine pelo WhatsApp (66) 99215-2521\n\n#AltaFloresta #AltaFlorestaMT #Reveillon2027 #CeiaDeAnoNovo #DocesESabores", "feed": ["retirada"], "story": "retirada"}, {"n": 14, "data": "31/12", "semana": "Quinta", "peca": "brinde", "hora": "19:00", "titulo": "Boa virada, Alta Floresta", "legenda": "Obrigado por deixar a Doces & Sabores fazer parte do seu 2026. Que a noite de hoje seja leve e a mesa, cheia.\n\nSiga @docesesaboresaf\n\n#AltaFloresta #AltaFlorestaMT #Reveillon2027 #CeiaDeAnoNovo #DocesESabores", "feed": ["brinde"], "story": "brinde"}, {"n": 15, "data": "01/01", "semana": "Sexta", "peca": "feliz", "hora": "09:00", "titulo": "Feliz 2027, Alta Floresta", "legenda": "Feliz Ano Novo. Que 2027 traga saúde, mesa farta e boa companhia. A gente se vê no balcão.\n\nCom carinho, equipe Doces & Sabores, uma marca Pão & Arte Panificadora.\n\nSiga @docesesaboresaf\n\n#AltaFloresta #AltaFlorestaMT #Reveillon2027 #CeiaDeAnoNovo #DocesESabores", "feed": ["feliz"], "story": "feliz"}]</script>
+<script>
+const P = JSON.parse(document.getElementById('dados').textContent);
+const dlg = document.getElementById('dlg'), mod = document.getElementById('mod');
+let op = 'opcao-a';
+const mini = c => (window.MINI && window.MINI[c]) || c;
+const hospedado = !!window.claude;
+let baixador = null;
+if (hospedado && window.claude.use) window.claude.use('downloads').then(d => { baixador = d; }).catch(() => {});
+
+const el = (tag, attrs = {}, ...filhos) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) k === 'text' ? e.textContent = v : e.setAttribute(k, v);
+  e.append(...filhos);
+  return e;
+};
+
+async function baixar(rel, botao) {
+  const caminho = `${op}/${rel}`, nome = 'reveillon-' + caminho.replaceAll('/', '-');
+  try {
+    if (baixador) {
+      const dados = await (await fetch(caminho)).blob();
+      await baixador.save({ filename: nome, data: dados });
+    } else if (!hospedado) {
+      el('a', { href: caminho, download: nome }).click();
+    } else {
+      botao.textContent = 'Segure a imagem para salvar';
+    }
+  } catch (e) {
+    botao.textContent = 'Não baixou: segure a imagem';
+  }
+}
+
+function abrir(n) {
+  const p = P[n - 1];
+  mod.textContent = '';
+  const fechar = el('button', { class: 'fecha', 'aria-label': 'Fechar', text: '×' });
+  fechar.onclick = () => dlg.close();
+  mod.append(el('div', { class: 'cab' }, el('div', {},
+    el('p', { class: 'dica', text: `Opção ${op.slice(-1).toUpperCase()} · Peça ${p.n} · ${p.semana}, ${p.data} às ${p.hora}` }), el('h3', { text: p.titulo })), fechar));
+  const palco = el('div', { class: p.feed.length ? 'palco' : 'palco so' });
+  if (p.feed.length) {
+    const trilho = el('div', { class: 'trilho' }, ...p.feed.map(f => el('img', { src: `${op}/feed/${f}.jpg`, alt: 'Feed: ' + p.titulo })));
+    const col = el('div', {}, trilho);
+    if (p.feed.length > 1) col.append(el('p', { class: 'dica', text: 'Arraste para o lado para ver as 4 imagens.' }));
+    palco.append(col);
+  }
+  if (p.story) palco.append(el('div', { class: 'st' }, el('img', { src: `${op}/stories/${p.story}.jpg`, alt: 'Story: ' + p.titulo })));
+  mod.append(palco);
+  const arquivos = [...p.feed.map((f, i) => [`feed/${f}.jpg`, p.feed.length > 1 ? `Baixar feed ${i + 1}` : 'Baixar feed']),
+    ...(p.story ? [[`stories/${p.story}.jpg`, 'Baixar story']] : [])];
+  for (const [caminho, rotulo] of arquivos) {
+    const b = el('button', { class: 'bt claro', text: rotulo });
+    b.onclick = () => baixar(caminho, b);
+    mod.append(b);
+  }
+  if (p.legenda) {
+    const caixa = el('div', { class: 'legenda', text: p.legenda });
+    const copiar = el('button', { class: 'bt', text: 'Copiar legenda' });
+    copiar.onclick = async () => {
+      try { await navigator.clipboard.writeText(p.legenda); copiar.textContent = 'Legenda copiada'; }
+      catch (e) { getSelection().selectAllChildren(caixa); copiar.textContent = 'Selecionada: copie'; }
+    };
+    mod.append(caixa, copiar);
+  } else {
+    mod.append(el('p', { class: 'dica', text: 'Story não leva legenda. Use o adesivo de link do WhatsApp sobre o botão.' }));
+  }
+  if (!dlg.open) dlg.showModal();
+  dlg.scrollTop = 0;
+}
+
+function trocar(o) {
+  op = o;
+  for (const i of document.querySelectorAll('img[data-rel]')) i.src = mini(`thumbs/${o}/${i.dataset.rel}.jpg`);
+  for (const b of document.querySelectorAll('[data-op]')) b.setAttribute('aria-pressed', b.dataset.op === o);
+}
+trocar(op);
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-op]');
+  if (t) return void trocar(t.dataset.op);
+  const d = e.target.closest('[data-baixar]');
+  if (d) return void baixar(d.dataset.baixar, d);
+  const b = e.target.closest('[data-n]');
+  if (b) return void abrir(+b.dataset.n);
+  if (e.target === dlg) dlg.close();
+});
+</script>
+</body>
+</html>
